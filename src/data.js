@@ -4,7 +4,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/asad-nawaz-509747248",
   github: "https://github.com/AsadNawaz77",
   cv: "/AsadNawaz-CV.pdf",
-  status: "Software engineer at bluecascade, open to remote roles",
+  status: "Software engineer at bluecascade",
   pitch:
     "I build React and React Native apps, and Shopify stores that sell. I'm based in Pakistan and work remotely.",
 };
